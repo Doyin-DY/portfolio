@@ -39,7 +39,7 @@ export default function About() {
               and I enjoy building clear, responsive interfaces.
             </p>
             <div className="mt-8 flex items-center gap-3">
-              <a href="public/Doyin-Yussuf-CV.docx" download className="flex items-center gap-3 rounded-full bg-lime px-6 py-3 text-sm font-semibold uppercase text-ink">
+              <a href="/Doyin-Yussuf-CV.docx" download className="flex items-center gap-3 rounded-full bg-lime px-6 py-3 text-sm font-semibold uppercase text-ink">
                 Download resume <FaDownload />
               </a>
               <a href="https://www.linkedin.com/in/oladoyin-yussuf-b61a92220" target="_blank" rel="noreferrer" aria-label="LinkedIn" className={icon}>
@@ -52,7 +52,7 @@ export default function About() {
           </div>
         </div>
 
-        <img src={about_pic} alt="Doyin Yussuf" className="mt-14 aspect-square w-full rounded-lg object-cover object-top md:aspect-[7/4]" />
+        <img src={about_pic} alt="Doyin Yussuf" className="mt-14 aspect-square w-full rounded-lg object-cover object-[50%_30%] md:aspect-[7/4]" />
 
         <div className="mt-14 grid gap-8 md:grid-cols-2">
           <h2 className="font-display text-4xl md:text-5xl">My Capabilities</h2>

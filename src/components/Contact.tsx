@@ -46,7 +46,7 @@ export default function Contact() {
               Say hello at <a href={`mailto:${EMAIL}`} className="text-white underline">{EMAIL}</a>
             </p>
             <p className="mt-2 text-neutral-400">
-              For more info, here’s my <a href="/Doyin-Yussuf-CV.pdf" download className="text-white underline">resume</a>
+              For more info, here’s my <a href="/Doyin-Yussuf-CV.docx" download className="text-white underline">resume</a>
             </p>
             <ul className="mt-6 flex gap-5 text-xl text-lime">
               {socials.map(({ label, url, Icon }) => (
