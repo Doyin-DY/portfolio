@@ -1,4 +1,4 @@
-import passport_photo_1 from '../assets/images/Passport_photo_1.jpeg'
+import passport_photo_1 from '../assets/images/passport_photo_1.jpeg'
 import { FaGithub, FaInbox, FaLinkedinIn, } from 'react-icons/fa'
 
 const icon = 'grid h-11 w-11 place-items-center rounded-full bg-neutral-900 text-lime'
