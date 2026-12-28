@@ -52,7 +52,7 @@ export default function About() {
           </div>
         </div>
 
-        <img src={about_pic} alt="Doyin Yussuf" className="mt-14 aspect-square w-full rounded-lg object-cover md:aspect-[7/4]" />
+        <img src={about_pic} alt="Doyin Yussuf" className="mt-14 aspect-square w-full rounded-lg object-cover object-top md:aspect-[7/4]" />
 
         <div className="mt-14 grid gap-8 md:grid-cols-2">
           <h2 className="font-display text-4xl md:text-5xl">My Capabilities</h2>
