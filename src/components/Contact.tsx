@@ -1,5 +1,5 @@
 import { useState, type ComponentProps } from 'react'
-import { FaGithub, FaInstagram, FaLinkedinIn, FaXTwitter } from 'react-icons/fa6'
+import { FaGithub, FaInstagram, FaLinkedinIn, } from 'react-icons/fa6'
 
 
 const FORM_URL = 'https://formspree.io/f/xeaknjoo'
@@ -7,10 +7,9 @@ const EMAIL = 'oladoyin.yussuf@gmail.com'
 
 
 const socials = [
-  { label: 'LinkedIn', url: 'YOUR_LINKEDIN_URL', Icon: FaLinkedinIn },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/oladoyin-yussuf-b61a92220', Icon: FaLinkedinIn },
   { label: 'GitHub', url: 'https://github.com/Doyin-DY', Icon: FaGithub },
-  { label: 'X', url: 'YOUR_X_URL', Icon: FaXTwitter },
-  { label: 'Instagram', url: 'YOUR_INSTAGRAM_URL', Icon: FaInstagram },
+  { label: 'Instagram', url: 'https://www.instagram.com/_more.life', Icon: FaInstagram },
 ]
 
 const field = 'mt-2 w-full rounded bg-neutral-900 px-4 py-3 text-white outline-none focus:ring-2 focus:ring-lime'
