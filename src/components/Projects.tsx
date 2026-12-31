@@ -1,4 +1,4 @@
-import {dy_rentals, qmb_wayfinder, space} from '../assets/images'
+import { dy_rentals, qmb_wayfinder, space, gist, ticket } from '../assets/images'
 
 type Project = {
   title: string
@@ -6,6 +6,7 @@ type Project = {
   image: string
   year: string
   role: string
+  tools: string
   live: string
   code?: string
 }
@@ -18,8 +19,42 @@ const projects: Project[] = [
     image: qmb_wayfinder,
     year: '2026',
     role: 'Solo designer and developer',
+    tools: 'React, Tailwind CSS, Djikstra\'s Algorithm',
     live: 'https://doyin-dy.github.io/qmb-wayfinder/',
     code: 'https://github.com/Doyin-DY/qmb-wayfinder',
+  },
+  {
+    title: 'GistBot',
+    description:
+      "A translation and summarising app that detects a text's language, translates it and condenses it. Built with React and Tailwind CSS, with Google's Gemini API called through a serverless function to keep the key private.",
+    image: gist,
+    year: '2025',
+    role: 'Solo designer and developer',
+    tools: 'React, Tailwind CSS, Google Gemini API',
+    live: 'https://text-bot-one.vercel.app/',
+    code: 'https://github.com/Doyin-DY/hng-x-stage3-chrome-AI-API.git',
+  },
+  {
+    title: 'Conference Ticket Generator',
+    description:
+      "A three-step app for booking a conference ticket: choose a ticket type, enter attendee details with a photo, then download the finished ticket. It includes form validation, saves progress in the browser and works on mobile and desktop.",
+    image: ticket,
+    year: '2025',
+    role: 'Solo designer and developer',
+    tools: 'React, Tailwind CSS, Cloudinary',
+    live: 'https://ticket-gen-three.vercel.app/',
+    code: 'https://github.com/Doyin-DY/hng-x-stage-2-ticket-generation.git',
+  },
+  {
+    title: 'Space Tourism Website',
+    description:
+      'A multi-page site for a space travel company, covering destinations, crew and technology. Built with React, React Router, Framer Motion and Tailwind CSS from a Frontend Mentor challenge.',
+    image: space,
+    year: '2024',
+    role: 'Front-end developer',
+    tools: 'React, React Router, Framer Motion, Tailwind CSS',
+    live: 'https://space-zeta-swart.vercel.app/',
+    code: 'https://github.com/Doyin-DY/Space',
   },
   {
     title: 'Car Rental Website',
@@ -28,19 +63,10 @@ const projects: Project[] = [
     image: dy_rentals,
     year: '2024',
     role: 'Front-end developer',
+    tools: 'React, Tailwind CSS, animate-on-scroll, React-Redux',
     live: 'https://dycars.vercel.app/',
     code: 'https://github.com/Doyin-DY/car-rental.git',
   },
-  {
-  title: 'Space Tourism Website',
-  description:
-    'A multi-page site for a space travel company, covering destinations, crew and technology. Built with React, React Router, Framer Motion and Tailwind CSS from a Frontend Mentor challenge.',
-  image: space,
-  year: '2024',
-  role: 'Front-end developer',
-  live: 'https://space-zeta-swart.vercel.app/',
-  code: 'https://github.com/Doyin-DY/Space',
-},
 ]
 
 export default function Projects() {
@@ -67,6 +93,10 @@ export default function Projects() {
                 <div className="flex justify-between py-3">
                   <dt className="text-neutral-400">Role</dt>
                   <dd>{p.role}</dd>
+                </div>
+                <div className="flex justify-between py-3">
+                  <dt className="text-neutral-400">Tools</dt>
+                  <dd>{p.tools}</dd>
                 </div>
               </dl>
 
